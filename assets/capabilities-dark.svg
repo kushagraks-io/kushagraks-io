@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%" height="100%" role="img" aria-labelledby="cap-dark-title">
+  <title id="cap-dark-title">Core Engineering Pillars — Applied AI, Full-Stack Product Systems, Local-First Engines, and 3D Spatial Computing</title>
+  <defs>
+    <linearGradient id="cd-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+  </defs>
+  <style><![CDATA[
+    .cd-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+    .cd-mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+  ]]></style>
+
+  <!-- Card 1 -->
+  <g transform="translate(4, 8)">
+    <rect x="0" y="0" width="286" height="204" rx="14" fill="url(#cd-bg)" stroke="#1E293B" stroke-width="1.3" />
+    <rect x="20" y="20" width="38" height="4" rx="2" fill="#34D399" />
+    <text x="20" y="52" class="cd-mono" font-size="11" font-weight="600" fill="#34D399" letter-spacing="0.8">01 / APPLIED AI &amp; VOICE</text>
+    <text x="20" y="82" class="cd-sans" font-size="17" font-weight="700" fill="#F8FAFC">Multilingual &amp; Vision AI</text>
+    <text x="20" y="110" class="cd-sans" font-size="13" fill="#94A3B8">Speech-first care triage, Gemini</text>
+    <text x="20" y="130" class="cd-sans" font-size="13" fill="#94A3B8">scheme guidance, and real-time</text>
+    <text x="20" y="150" class="cd-sans" font-size="13" fill="#94A3B8">hand-landmark input pipelines.</text>
+    <text x="20" y="184" class="cd-mono" font-size="11" fill="#64748B">Gemini · Wispr · OpenCV · MediaPipe</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(306, 8)">
+    <rect x="0" y="0" width="286" height="204" rx="14" fill="url(#cd-bg)" stroke="#1E293B" stroke-width="1.3" />
+    <rect x="20" y="20" width="38" height="4" rx="2" fill="#38BDF8" />
+    <text x="20" y="52" class="cd-mono" font-size="11" font-weight="600" fill="#38BDF8" letter-spacing="0.8">02 / PRODUCT SYSTEMS</text>
+    <text x="20" y="82" class="cd-sans" font-size="17" font-weight="700" fill="#F8FAFC">Full-Stack Web &amp; APIs</text>
+    <text x="20" y="110" class="cd-sans" font-size="13" fill="#94A3B8">Type-safe Next.js 16 applications</text>
+    <text x="20" y="130" class="cd-sans" font-size="13" fill="#94A3B8">backed by FastAPI, Spring Boot,</text>
+    <text x="20" y="150" class="cd-sans" font-size="13" fill="#94A3B8">PostgreSQL, and Dockerized services.</text>
+    <text x="20" y="184" class="cd-mono" font-size="11" fill="#64748B">Next.js 16 · FastAPI · Spring · PG</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(608, 8)">
+    <rect x="0" y="0" width="286" height="204" rx="14" fill="url(#cd-bg)" stroke="#1E293B" stroke-width="1.3" />
+    <rect x="20" y="20" width="38" height="4" rx="2" fill="#A78BFA" />
+    <text x="20" y="52" class="cd-mono" font-size="11" font-weight="600" fill="#A78BFA" letter-spacing="0.8">03 / LOCAL-FIRST DATA</text>
+    <text x="20" y="82" class="cd-sans" font-size="17" font-weight="700" fill="#F8FAFC">Privacy-First Workspaces</text>
+    <text x="20" y="110" class="cd-sans" font-size="13" fill="#94A3B8">In-browser PDF parsing, OCR</text>
+    <text x="20" y="130" class="cd-sans" font-size="13" fill="#94A3B8">extraction, Zod validation, and</text>
+    <text x="20" y="150" class="cd-sans" font-size="13" fill="#94A3B8">zero-cloud IndexedDB persistence.</text>
+    <text x="20" y="184" class="cd-mono" font-size="11" fill="#64748B">Dexie · PDF.js · Tesseract · Vitest</text>
+  </g>
+
+  <!-- Card 4 -->
+  <g transform="translate(910, 8)">
+    <rect x="0" y="0" width="286" height="204" rx="14" fill="url(#cd-bg)" stroke="#1E293B" stroke-width="1.3" />
+    <rect x="20" y="20" width="38" height="4" rx="2" fill="#FBBF24" />
+    <text x="20" y="52" class="cd-mono" font-size="11" font-weight="600" fill="#FBBF24" letter-spacing="0.8">04 / SPATIAL &amp; MOBILE UI</text>
+    <text x="20" y="82" class="cd-sans" font-size="17" font-weight="700" fill="#F8FAFC">3D WebGL &amp; Native Compose</text>
+    <text x="20" y="110" class="cd-sans" font-size="13" fill="#94A3B8">60 FPS Three.js worlds with GSAP</text>
+    <text x="20" y="130" class="cd-sans" font-size="13" fill="#94A3B8">choreography and adaptive Kotlin</text>
+    <text x="20" y="150" class="cd-sans" font-size="13" fill="#94A3B8">Jetpack Compose mobile interfaces.</text>
+    <text x="20" y="184" class="cd-mono" font-size="11" fill="#64748B">Three.js · R3F · GSAP · Kotlin</text>
+  </g>
+</svg>
