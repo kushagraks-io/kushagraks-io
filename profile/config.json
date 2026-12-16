@@ -1,0 +1,111 @@
+{
+  "username": "kushagraks-io",
+  "headerName": "KUSHAGRA",
+  "role": "Full-stack & applied AI engineer shipping product systems",
+  "location": "India",
+  "avatar": "profile/avatar.jpg",
+  "about": [
+    {
+      "message": "shipping LabLens, a local-first OCR blood-test workspace",
+      "date": "today"
+    },
+    {
+      "message": "exploring voice-first healthcare workflows & Gemini agents",
+      "date": "this week"
+    },
+    {
+      "message": "built SehatSaathi for Scaler x Wispr Flow voice hackathon",
+      "date": "last month"
+    },
+    {
+      "message": "launched JanSahayak & AquaSathi multilingual AI platforms",
+      "date": "Nov 2026"
+    },
+    {
+      "message": "crafted Sky Fortress, an interactive 3D Three.js portfolio",
+      "date": "Jul 2026"
+    },
+    {
+      "message": "init: B.Tech CSE @ Ajeenkya DY Patil University, India",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "TypeScript", "slug": "typescript", "color": "#3178C6" },
+    { "name": "JavaScript", "slug": "javascript", "color": "#F7DF1E" },
+    { "name": "Python", "slug": "python", "color": "#3776AB" },
+    { "name": "React", "slug": "react", "color": "#61DAFB" },
+    { "name": "Next.js", "slug": "nextdotjs", "color": "" },
+    { "name": "Node.js", "slug": "nodedotjs", "color": "#5FA04E" },
+    { "name": "FastAPI", "slug": "fastapi", "color": "#009688" },
+    { "name": "Spring Boot", "slug": "springboot", "color": "#6DB33F" },
+    { "name": "Three.js", "slug": "threedotjs", "color": "" },
+    { "name": "GSAP", "slug": "greensock", "color": "#88CE02" },
+    { "name": "Tailwind", "slug": "tailwindcss", "color": "#06B6D4" },
+    { "name": "PostgreSQL", "slug": "postgresql", "color": "#4169E1" },
+    { "name": "Docker", "slug": "docker", "color": "#2496ED" },
+    { "name": "Kotlin", "slug": "kotlin", "color": "#7F52FF" },
+    { "name": "OpenCV", "slug": "opencv", "color": "#5C3EE8" },
+    { "name": "Gemini AI", "slug": "googlegemini", "color": "#8E75B2" }
+  ],
+  "projects": [
+    {
+      "name": "lablens",
+      "url": "https://github.com/kushagraks-io/lablens",
+      "description": "Local-first blood-test OCR workspace & biomarker trend analyzer.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["nextjs", "indexeddb", "ocr"]
+    },
+    {
+      "name": "SehatSaathi",
+      "url": "https://github.com/kushagraks-io/SehatSaathi",
+      "description": "Voice-first multilingual home-care companion for health workers.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["voice-ai", "postgresql", "docker"]
+    },
+    {
+      "name": "JanSahayak",
+      "url": "https://github.com/kushagraks-io/JanSahayak",
+      "description": "Gemini-powered multilingual welfare scheme eligibility navigator.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["gemini-ai", "civic-tech", "react"]
+    },
+    {
+      "name": "sky-fortress-portfolio",
+      "url": "https://github.com/kushagraks-io/sky-fortress-portfolio",
+      "description": "Interactive 3D WebGL floating sky-fortress developer portfolio.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["threejs", "r3f", "gsap"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Portfolio",
+      "handle": "kushagrashukla",
+      "slug": "googlechrome",
+      "url": "https://kushagrashukla.dpdns.org/"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@kushagraks-io",
+      "slug": "github",
+      "url": "https://github.com/kushagraks-io"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "kushagrashukla10",
+      "slug": "linkedin",
+      "url": "https://www.linkedin.com/in/kushagrashukla10/"
+    },
+    {
+      "label": "Email",
+      "handle": "kushrshukla",
+      "slug": "gmail",
+      "url": "mailto:kushrshukla@gmail.com"
+    }
+  ]
+}

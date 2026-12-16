@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GitHub Profile Cards Preview — kushagraks-io</title>
+  <style>
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #0d1117; color: #e6edf3; }
+    .bar { position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; align-items: center; padding: 12px 24px; background: #161b22; border-bottom: 1px solid #30363d; }
+    .btn { cursor: pointer; padding: 6px 14px; border-radius: 6px; border: 1px solid #30363d; background: #21262d; color: #e6edf3; font-weight: 600; }
+    .wrap { max-width: 894px; margin: 28px auto; padding: 24px; border: 1px solid #30363d; border-radius: 12px; }
+    body.light { background: #ffffff; color: #1f2328; }
+    body.light .bar { background: #f6f8fa; border-color: #d0d7de; }
+    body.light .btn { background: #ffffff; color: #1f2328; border-color: #d0d7de; }
+    body.light .wrap { border-color: #d0d7de; }
+    .stack > img { width: 100%; display: block; margin-bottom: 14px; }
+    .pair { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+    .pair > img, .pair > a { width: 49%; display: block; }
+    .pair > a > img, .quad > a > img { width: 100%; display: block; }
+    .quad { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 14px; }
+    .quad > a { width: 23.5%; display: block; }
+  </style>
+</head>
+<body>
+  <div class="bar">
+    <strong>kushagraks-io / README.md (894px GitHub Width Preview)</strong>
+    <button class="btn" onclick="toggleTheme()">Switch Light / Dark</button>
+  </div>
+  <div class="wrap">
+    <div class="stack" id="cards"></div>
+  </div>
+  <script>
+    let mode = "dark";
+    function draw() {
+      const m = mode;
+      document.getElementById("cards").innerHTML = `
+        <img src="./cards/header-${m}.svg" alt="Header" />
+        <img src="./cards/about-${m}.svg" alt="About" />
+        <img src="./cards/stack-${m}.svg" alt="Stack" />
+        <div class="pair">
+          <img src="./cards/stats-${m}.svg" alt="Stats" />
+          <img src="./cards/languages-${m}.svg" alt="Languages" />
+        </div>
+        <img src="./cards/streak-${m}.svg" alt="Streak" />
+        <img src="./cards/projects-heading-${m}.svg" alt="Projects" />
+        <div class="pair">
+          <a href="https://github.com/kushagraks-io/lablens"><img src="./cards/project-1-${m}.svg" alt="Project 1" /></a>
+          <a href="https://github.com/kushagraks-io/SehatSaathi"><img src="./cards/project-2-${m}.svg" alt="Project 2" /></a>
+        </div>
+        <div class="pair">
+          <a href="https://github.com/kushagraks-io/JanSahayak"><img src="./cards/project-3-${m}.svg" alt="Project 3" /></a>
+          <a href="https://github.com/kushagraks-io/sky-fortress-portfolio"><img src="./cards/project-4-${m}.svg" alt="Project 4" /></a>
+        </div>
+        <div class="quad">
+          <a href="https://kushagrashukla.dpdns.org/"><img src="./cards/link-1-${m}.svg" alt="Link 1" /></a>
+          <a href="https://github.com/kushagraks-io"><img src="./cards/link-2-${m}.svg" alt="Link 2" /></a>
+          <a href="https://www.linkedin.com/in/kushagrashukla10/"><img src="./cards/link-3-${m}.svg" alt="Link 3" /></a>
+          <a href="mailto:kushrshukla@gmail.com"><img src="./cards/link-4-${m}.svg" alt="Link 4" /></a>
+        </div>
+        <img src="./cards/footer-${m}.svg" alt="Footer" />
+      `;
+    }
+    function toggleTheme() {
+      mode = mode === "dark" ? "light" : "dark";
+      document.body.classList.toggle("light", mode === "light");
+      draw();
+    }
+    draw();
+  </script>
+</body>
+</html>
