@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 340" width="630" height="340" role="img" aria-labelledby="sts-light-title">
-  <title id="sts-light-title">GitHub Stats — 38 commits, 2 PRs, 9 repos</title>
+  <title id="sts-light-title">GitHub Stats — 38 commits, 0 PRs, 9 repos</title>
   <style><![CDATA[
     
     @font-face {
@@ -46,8 +46,6 @@
 .tw-0-6 { animation: dropBlock 12s ease-out infinite; animation-delay: 0.36s; }
 .tw-0-7 { animation: dropBlock 12s ease-out infinite; animation-delay: 0.42s; }
 .tw-lbl-0 { animation: rowFade 12s ease-out infinite; animation-delay: 0.20s; }
-.tw-1-0 { animation: dropBlock 12s ease-out infinite; animation-delay: 0.14s; }
-.tw-1-1 { animation: dropBlock 12s ease-out infinite; animation-delay: 0.20s; }
 .tw-lbl-1 { animation: rowFade 12s ease-out infinite; animation-delay: 0.34s; }
 .tw-lbl-2 { animation: rowFade 12s ease-out infinite; animation-delay: 0.48s; }
 .tw-lbl-3 { animation: rowFade 12s ease-out infinite; animation-delay: 0.62s; }
@@ -74,8 +72,8 @@
     <rect x="51" y="253" width="54" height="16" rx="3.5" fill="#F1E2DD" opacity="0.55" /><rect x="51" y="232" width="54" height="16" rx="3.5" fill="#F1E2DD" opacity="0.55" /><rect x="51" y="211" width="54" height="16" rx="3.5" fill="#F1E2DD" opacity="0.55" /><rect x="51" y="190" width="54" height="16" rx="3.5" fill="#F1E2DD" opacity="0.55" /><rect x="51" y="169" width="54" height="16" rx="3.5" fill="#F1E2DD" opacity="0.55" /><rect x="51" y="148" width="54" height="16" rx="3.5" fill="#F1E2DD" opacity="0.55" /><rect x="51" y="127" width="54" height="16" rx="3.5" fill="#F1E2DD" opacity="0.55" /><rect x="51" y="106" width="54" height="16" rx="3.5" fill="#F1E2DD" opacity="0.55" /><rect class="tw-0-0" x="51" y="253" width="54" height="16" rx="3.5" fill="#F7C6BF" /><rect class="tw-0-1" x="51" y="232" width="54" height="16" rx="3.5" fill="#F7C6BF" /><rect class="tw-0-2" x="51" y="211" width="54" height="16" rx="3.5" fill="#F08A80" /><rect class="tw-0-3" x="51" y="190" width="54" height="16" rx="3.5" fill="#F08A80" /><rect class="tw-0-4" x="51" y="169" width="54" height="16" rx="3.5" fill="#E1141A" /><rect class="tw-0-5" x="51" y="148" width="54" height="16" rx="3.5" fill="#E1141A" /><rect class="tw-0-6" x="51" y="127" width="54" height="16" rx="3.5" fill="#9A0B10" /><rect class="tw-0-7" x="51" y="106" width="54" height="16" rx="3.5" fill="#9A0B10" />
       <text class="mono tw-lbl-0" x="78" y="96" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C">38</text>
       <text x="78" y="306" text-anchor="middle" class="mono" font-size="13.5" fill="#7A5E5A">commits</text>
-    <rect x="169" y="253" width="54" height="16" rx="3.5" fill="#F1E2DD" opacity="0.55" /><rect x="169" y="232" width="54" height="16" rx="3.5" fill="#F1E2DD" opacity="0.55" /><rect x="169" y="211" width="54" height="16" rx="3.5" fill="#F1E2DD" opacity="0.55" /><rect x="169" y="190" width="54" height="16" rx="3.5" fill="#F1E2DD" opacity="0.55" /><rect x="169" y="169" width="54" height="16" rx="3.5" fill="#F1E2DD" opacity="0.55" /><rect x="169" y="148" width="54" height="16" rx="3.5" fill="#F1E2DD" opacity="0.55" /><rect x="169" y="127" width="54" height="16" rx="3.5" fill="#F1E2DD" opacity="0.55" /><rect x="169" y="106" width="54" height="16" rx="3.5" fill="#F1E2DD" opacity="0.55" /><rect class="tw-1-0" x="169" y="253" width="54" height="16" rx="3.5" fill="#F7C6BF" /><rect class="tw-1-1" x="169" y="232" width="54" height="16" rx="3.5" fill="#F7C6BF" />
-      <text class="mono tw-lbl-1" x="196" y="222" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C">2</text>
+    <rect x="169" y="253" width="54" height="16" rx="3.5" fill="#F1E2DD" opacity="0.55" /><rect x="169" y="232" width="54" height="16" rx="3.5" fill="#F1E2DD" opacity="0.55" /><rect x="169" y="211" width="54" height="16" rx="3.5" fill="#F1E2DD" opacity="0.55" /><rect x="169" y="190" width="54" height="16" rx="3.5" fill="#F1E2DD" opacity="0.55" /><rect x="169" y="169" width="54" height="16" rx="3.5" fill="#F1E2DD" opacity="0.55" /><rect x="169" y="148" width="54" height="16" rx="3.5" fill="#F1E2DD" opacity="0.55" /><rect x="169" y="127" width="54" height="16" rx="3.5" fill="#F1E2DD" opacity="0.55" /><rect x="169" y="106" width="54" height="16" rx="3.5" fill="#F1E2DD" opacity="0.55" />
+      <text class="mono tw-lbl-1" x="196" y="253" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C">0</text>
       <text x="196" y="306" text-anchor="middle" class="mono" font-size="13.5" fill="#7A5E5A">PRs</text>
     <rect x="287" y="253" width="54" height="16" rx="3.5" fill="#F1E2DD" opacity="0.55" /><rect x="287" y="232" width="54" height="16" rx="3.5" fill="#F1E2DD" opacity="0.55" /><rect x="287" y="211" width="54" height="16" rx="3.5" fill="#F1E2DD" opacity="0.55" /><rect x="287" y="190" width="54" height="16" rx="3.5" fill="#F1E2DD" opacity="0.55" /><rect x="287" y="169" width="54" height="16" rx="3.5" fill="#F1E2DD" opacity="0.55" /><rect x="287" y="148" width="54" height="16" rx="3.5" fill="#F1E2DD" opacity="0.55" /><rect x="287" y="127" width="54" height="16" rx="3.5" fill="#F1E2DD" opacity="0.55" /><rect x="287" y="106" width="54" height="16" rx="3.5" fill="#F1E2DD" opacity="0.55" />
       <text class="mono tw-lbl-2" x="314" y="253" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C">0</text>
