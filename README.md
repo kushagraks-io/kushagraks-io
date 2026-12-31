@@ -78,7 +78,7 @@
 </p>
 
 <p align="center">
-  <a href="https://kushagrashukla.dpdns.org/"><picture>
+  <a href="https://kushagra-portfolio.pages.dev/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-1-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-1-light.svg">
   <img alt="Portfolio link" src="./profile/cards/link-1-dark.svg" width="23%">
